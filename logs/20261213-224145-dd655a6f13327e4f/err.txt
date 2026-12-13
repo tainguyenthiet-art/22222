@@ -1,0 +1,12 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-uxtcym5e\main.py", line 10, in <module>
+    print(result)
+          ^^^^^^
+NameError: name 'result' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-11hyh_dh\main.py", line 10, in <module>
+    print(result)
+          ^^^^^^
+NameError: name 'result' is not defined

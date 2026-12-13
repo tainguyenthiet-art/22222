@@ -1,0 +1,70 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-0it_vimh\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xwlf94sg\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-36nk0_ii\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-540q_bzg\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5bxzajr2\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-883kcjp1\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-07afdz7r\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-twvssrua\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-w032109p\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-nr6lecc6\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-g900zwge\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tqirwz0t\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-06wki1yg\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-yltbbo06\main.py", line 6, in <module>
+    is_tang=all(a[i] < a[i + 1])
+TypeError: 'bool' object is not iterable
